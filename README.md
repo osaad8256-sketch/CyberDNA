@@ -1,58 +1,377 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🧬 CyberDNA
+### Smart Tourism, Travel Management & Digital Security Platform
 
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <strong>An integrated digital platform designed to enhance travel experiences through smart tourism services, intelligent assistance, booking management, and secure user workflows.</strong>
 </p>
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 🌍 Overview
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+**CyberDNA** is a Laravel-based web application that brings multiple digital services together in one platform.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+The project combines tourism discovery, travel planning, accommodation and booking management, digital services, and user security features within a unified environment.
 
-## Learning Laravel
+It is designed to provide users with convenient access to travel-related services while offering administrators tools to manage platform operations, users, bookings, and security activities.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## ✨ Key Features
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### 🗺️ Tourism & Destination Management
+- Destination discovery and browsing.
+- Tourist attractions management.
+- Attraction information and destination details.
+- Nearby places discovery.
+- Tourism-focused user experiences.
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+### ✈️ Travel & Booking Management
+- Booking management workflows.
+- Hotel listings and hotel booking management.
+- Ticket management.
+- Trip planning and itinerary-related functionality.
+- User booking history and management.
 
-## Agentic Development
+### 🤖 AI & Smart Assistance
+- AI Chat interface.
+- Smart assistance workflows.
+- Dedicated trip-planning functionality.
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+*AI provider configuration and implementation details depend on the project's actual integration settings.*
 
-```bash
-composer require laravel/boost --dev
+### 🔐 CyberDNA Security Layer
+- OTP verification workflows.
+- Dedicated identity verification pages.
+- Custom CyberDNA middleware.
+- Security monitoring and security logs.
+- User authentication and authorization workflows.
 
-php artisan boost:install
+### 💳 Digital Wallet & Transactions
+- Wallet management.
+- Transaction records.
+- Payment-related data models.
+- User financial activity management.
+
+### 🛒 Products & Orders
+- Product management.
+- Shopping cart functionality.
+- Order management.
+- Administrative product operations.
+
+### 🛠️ Administration Dashboard
+- Dashboard and management controllers.
+- User management.
+- Destination and attraction management.
+- Hotel and booking management.
+- Product management.
+- Ticket administration.
+- Security monitoring.
+
+---
+
+## 🧰 Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| PHP | Backend development |
+| Laravel | Application framework |
+| MySQL / SQLite | Database options, depending on configuration |
+| Blade | Server-side UI rendering |
+| JavaScript | Frontend interactions |
+| CSS | Interface styling |
+| Tailwind CSS | Utility-based styling |
+| Vite | Frontend asset bundling |
+| Composer | PHP dependency management |
+| NPM | JavaScript dependency management |
+
+---
+
+## 🏗️ System Architecture
+
+```mermaid
+flowchart TD
+    A[User / Administrator] --> B[Laravel Web Application]
+
+    B --> C[Authentication & OTP]
+    B --> D[Tourism Services]
+    B --> E[Booking & Hotels]
+    B --> F[Products & Orders]
+    B --> G[Wallet & Transactions]
+    B --> H[AI Chat & Trip Planning]
+    B --> I[CyberDNA Security Layer]
+
+    C --> J[(Database)]
+    D --> J
+    E --> J
+    F --> J
+    G --> J
+    H --> J
+    I --> J
+
+    B --> K[Admin Dashboard]
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+---
 
-## Contributing
+## 🗂️ Project Structure
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+```text
+CyberDNA/
+│
+├── app/
+│   ├── Http/
+│   │   ├── Controllers/
+│   │   │   ├── Admin/
+│   │   │   ├── Auth/
+│   │   │   ├── AIChatController.php
+│   │   │   ├── CyberDNAController.php
+│   │   │   ├── BookingController.php
+│   │   │   ├── HotelController.php
+│   │   │   ├── WalletController.php
+│   │   │   └── TripPlannerController.php
+│   │   │
+│   │   └── Middleware/
+│   │
+│   ├── Models/
+│   └── Providers/
+│
+├── bootstrap/
+├── config/
+├── database/
+│   ├── migrations/
+│   ├── factories/
+│   └── seeders/
+│
+├── public/
+│   ├── images/
+│   └── videos/
+│
+├── resources/
+│   ├── css/
+│   ├── js/
+│   ├── lang/
+│   └── views/
+│
+├── routes/
+│   ├── web.php
+│   ├── auth.php
+│   └── console.php
+│
+├── storage/
+├── tests/
+│
+├── artisan
+├── composer.json
+├── package.json
+├── vite.config.js
+└── README.md
+```
 
-## Code of Conduct
+---
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## ⚙️ Installation & Setup
 
-## Security Vulnerabilities
+Follow these steps to run CyberDNA locally.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### 1. Prerequisites
 
-## License
+Install the following tools:
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+- PHP version compatible with `composer.json`.
+- Composer.
+- MySQL or SQLite.
+- Node.js and NPM.
+- Git.
+- Laragon (recommended for Windows development).
+
+### 2. Clone the Repository
+
+```bash
+git clone https://github.com/osaad8256-sketch/CyberDNA.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd CyberDNA
+```
+
+### 3. Install Backend Dependencies
+
+```bash
+composer install
+```
+
+### 4. Install Frontend Dependencies
+
+```bash
+npm install
+```
+
+### 5. Configure Environment Variables
+
+Create your local environment file:
+
+```bash
+cp .env.example .env
+```
+
+On Windows, you can also copy `.env.example` manually and rename the copy to `.env`.
+
+Generate the Laravel application key:
+
+```bash
+php artisan key:generate
+```
+
+### 6. Configure the Database
+
+Open `.env` and configure your database connection.
+
+Example for MySQL:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=cyberdna
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Create a database named `cyberdna` using phpMyAdmin or your preferred database manager.
+
+Make sure the database credentials match your local environment.
+
+### 7. Run Database Migrations
+
+```bash
+php artisan migrate
+```
+
+If the project has prepared seed data, and you have verified that its seeder is safe to run:
+
+```bash
+php artisan db:seed
+```
+
+### 8. Build Frontend Assets
+
+For development:
+
+```bash
+npm run dev
+```
+
+For production assets:
+
+```bash
+npm run build
+```
+
+### 9. Start the Laravel Server
+
+Open another terminal inside the project directory:
+
+```bash
+php artisan serve
+```
+
+The application will normally be available at:
+
+**http://127.0.0.1:8000**
+
+---
+
+## 🧪 Testing
+
+Run the Laravel test suite:
+
+```bash
+php artisan test
+```
+
+Or use PHPUnit directly:
+
+```bash
+vendor/bin/phpunit
+```
+
+---
+
+## 🔒 Security Considerations
+
+CyberDNA follows a security-conscious development approach.
+
+- Environment credentials must remain outside version control.
+- Never publish `.env` files.
+- Keep API keys and external service credentials private.
+- Validate user input on the server side.
+- Use authentication and authorization middleware for protected operations.
+- Keep production dependencies updated.
+- Avoid publishing real user records, session files, or private uploads.
+
+---
+
+## 🚀 Development Workflow
+
+Recommended workflow for contributing:
+
+```bash
+git pull origin main
+
+composer install
+npm install
+
+php artisan migrate
+
+npm run dev
+php artisan serve
+```
+
+Before committing changes:
+
+```bash
+git status
+```
+
+Then:
+
+```bash
+git add .
+git commit -m "Describe your changes"
+git push origin main
+```
+
+---
+
+## 📌 Future Improvements
+
+Potential areas for continued development:
+
+- Expanded AI-powered travel assistance.
+- More advanced trip recommendations.
+- Enhanced security monitoring.
+- Improved booking and payment workflows.
+- Additional analytics and reporting.
+- Further performance and accessibility improvements.
+
+---
+
+## 👨‍💻 Repository
+
+**GitHub:**  
+https://github.com/osaad8256-sketch/CyberDNA
+
+**Repository Name:** CyberDNA
+
+---
+
+## 📄 License
+
+A license has not yet been specified. All rights and permissions should be defined by the repository owner before reuse or distribution.
+
+---
+
+<p align="center">
+  <strong>CyberDNA — Connecting Smart Tourism, Digital Experiences & Security.</strong>
+</p>
